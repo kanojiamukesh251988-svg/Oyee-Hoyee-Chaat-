@@ -1,46 +1,103 @@
 # Oyee Hoyee Chaat — Website
 
-## Before you publish, replace these placeholders
+A production-ready, mobile-first website for **Oyee Hoyee Chaat**, a street food stall at Nangal Raya Shopping Complex. Built with plain HTML, CSS and JavaScript — no build step required.
 
-### 1. Domain
-In `index.html`, `robots.txt`, and `sitemap.xml`, replace every
-`https://REPLACE-WITH-YOUR-DOMAIN/` with your real Cloudflare Pages URL
-(e.g. `https://oyee-hoyee-chaat.pages.dev`) once you have it — then re-upload.
+## Tagline
+**Fresh • Hygienic • Delicious**
 
-### 2. Photos
-Add real photos to an `images/` folder next to `index.html`, using these exact filenames
-(or edit the `src=` in index.html to match your filenames):
-- hero-placeholder.jpg — stall counter shot
-- pani-puri-placeholder.jpg, aloo-tikki-placeholder.jpg, cheese-burger-placeholder.jpg, pav-bhaji-placeholder.jpg
-- gallery-1 through gallery-6-placeholder.jpg
+## Folder structure
 
-### 3. Prices
-In `index.html`, find the Menu section — every `₹—` needs your real price.
+```
+.
+├── index.html        Main page (SEO meta, Open Graph, Twitter cards, schema.org)
+├── styles.css         Red-black-gold theme, mobile-first responsive styling
+├── script.js           Nav toggle, menu tabs, scroll reveal animations
+├── robots.txt          Search engine crawl rules
+├── sitemap.xml          Sitemap for search engines
+├── README.md            This file
+└── images/
+    ├── logo.png              Circular brand logo
+    ├── favicon.png           Browser tab icon
+    ├── hero-bg.jpg           Hero banner background
+    ├── og-image.jpg          Social sharing preview image
+    ├── golgappe.jpg
+    ├── suji-golgappe.jpg
+    ├── dahi-bhalla.jpg
+    ├── papdi-chaat.jpg
+    ├── aloo-chaat.jpg
+    ├── aloo-tikki.jpg
+    ├── veg-mayo-burger.jpg
+    ├── desi-burger.jpg
+    ├── tandoori-burger.jpg
+    ├── cheese-slice-burger.jpg
+    ├── vada-pav.jpg
+    ├── dabeli.jpg
+    ├── chowmein.jpg
+    ├── bread-pakora.jpg
+    ├── pav-bhaji.jpg
+    ├── stall-front.jpg
+    ├── gallery-1.jpg
+    └── gallery-2.jpg
+```
 
-### 4. Reviews
-In the "What Customers Say" section, replace the three placeholder quotes and
-names with real customer reviews once you have them. Don't publish the
-placeholders as if they were real.
+**Real photos are now in place** for: `golgappe.jpg`, `suji-golgappe.jpg`, `dahi-bhalla.jpg`, `papdi-chaat.jpg`, `veg-mayo-burger.jpg`, `cheese-slice-burger.jpg`, `vada-pav.jpg`, `dabeli.jpg`, `chowmein.jpg`, `bread-pakora.jpg`, `pav-bhaji.jpg`, plus two bonus shots in `gallery-1.jpg` and `gallery-2.jpg`.
 
-### 5. Map
-The embedded map currently searches for "Nangal Raya Shopping Complex Delhi."
-Once you have your exact Google Maps link/pin, replace the `src` of the
-`iframe` in the Location section with your specific location's embed link for
-a more accurate pin.
+Still using **generated placeholders** (swap these before launch, same filenames): `aloo-chaat.jpg`, `aloo-tikki.jpg`, `desi-burger.jpg`, `tandoori-burger.jpg`, `hero-bg.jpg`, `og-image.jpg`, `logo.png`, `favicon.png`, `stall-front.jpg`.
 
-### 6. FAQ
-One FAQ answer (about bulk/party orders) is a placeholder — confirm your
-policy and edit the answer.
+## Before you launch — replace these placeholders
 
-## Already filled in for you
-- Business name: Oyee Hoyee Chaat
-- Tagline: "Taste You Love • Pure and hygiene food"
-- Phone/WhatsApp: +91 98992 42643
-- Location: Nangal Raya shopping complex
-- Hours: 4 PM – 10 PM daily
-- Full menu categories and items (Golgappe, Chaat, Burgers, Fast Food)
+1. **Images** — swap every file in `images/` for real photos, same filenames and roughly the same aspect ratio (menu photos are 4:3).
+2. **Domain** — the canonical URL, Open Graph URL, Twitter card image URL, and sitemap URLs all use `https://oyeehoyeechaat.pages.dev/`. Once you have a custom domain, find-and-replace this across `index.html`, `robots.txt`, and `sitemap.xml`.
+3. **Google Map** — the embedded map uses a text search for "Nangal Raya Shopping Complex, New Delhi." For a precise pin, get an embed link from Google Maps (Share → Embed a map) for the exact stall location and swap the `iframe` `src` in the Contact section.
+4. **Instagram handle** — the Instagram button currently links to `instagram.com/oyeehoyeechaat`. Update to the real handle in `index.html`.
+5. **Phone number** — WhatsApp and Call links use `+91 98992 42643`. Update in `index.html` if this changes (search for `919899242643`).
 
-## Uploading to GitHub
-Upload all files (`index.html`, `styles.css`, `script.js`, `robots.txt`,
-`sitemap.xml`, and your `images/` folder) so `index.html` sits at the root
-of the repository — then follow Step 5 (Cloudflare Pages) in the blueprint.
+## Deploy on Cloudflare Pages
+
+1. Push this folder to a GitHub repository (see below).
+2. In the Cloudflare dashboard, go to **Workers & Pages → Create → Pages → Connect to Git**.
+3. Select your repository.
+4. Build settings: **Framework preset: None**, **Build command: (leave empty)**, **Build output directory: /** (root).
+5. Click **Save and Deploy**. Cloudflare will give you a `*.pages.dev` URL immediately.
+6. (Optional) Add a custom domain under **Custom domains** in your Pages project settings.
+
+## Deploy on GitHub Pages (alternative)
+
+1. Push this folder to a GitHub repository.
+2. Go to **Settings → Pages**.
+3. Under **Source**, choose the branch (e.g. `main`) and root folder `/`.
+4. Save — your site will be live at `https://<username>.github.io/<repo>/`.
+
+## Push to GitHub from scratch
+
+```bash
+cd oyee-hoyee-chaat
+git init
+git add .
+git commit -m "Initial site: Oyee Hoyee Chaat"
+git branch -M main
+git remote add origin https://github.com/<your-username>/<your-repo>.git
+git push -u origin main
+```
+
+## Features included
+
+- Mobile-first responsive layout, sticky navbar with hamburger menu on small screens
+- Hero banner with tagline "Fresh • Hygienic • Delicious"
+- Full menu with tabbed categories (Golgappe, Chaat, Burgers, Fast Food) and exact pricing
+- Why Choose Us, Customer Reviews, FAQ (with schema markup), and Contact sections
+- WhatsApp, Call, and Instagram buttons, plus a floating WhatsApp button
+- Embedded Google Map
+- SEO meta tags, Open Graph, Twitter Card, and Restaurant + FAQ schema.org JSON-LD
+- Lazy-loaded images, smooth scroll, and scroll-reveal animations
+- No build tools, frameworks, or dependencies — deploys as-is
+
+## Local preview
+
+Just open `index.html` in a browser, or serve the folder locally:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
