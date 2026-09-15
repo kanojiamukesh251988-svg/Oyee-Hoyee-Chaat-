@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
 <title>Oyee Hoyee Chaat | Nangal Raya Shopping Complex</title>
-<link rel="icon" href="images/logo.png">
+<link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -15,7 +15,7 @@
 <header class="navbar" id="navbar">
   <div class="nav-inner">
     <a href="#home" class="brand">
-      <img src="images/logo.png" alt="Oyee Hoyee Chaat logo" class="brand-logo">
+      <img src="logo.png" alt="Oyee Hoyee Chaat logo" class="brand-logo">
       <span class="brand-text">Oyee Hoyee <em>Chaat</em></span>
     </a>
     <nav class="nav-links" id="navLinks">
@@ -83,13 +83,12 @@
 <section class="gallery" id="gallery">
   <h2 class="section-title">Gallery</h2>
   <div class="gallery-grid">
-    <img src="images/golgappe.jpg" alt="Golgappa">
-    <img src="images/dahi-golgappe.jpg" alt="Dahi Golgappe">
-    <img src="images/dahi-bhalla.jpg" alt="Dahi Bhalla">
-    <img src="images/dabeli.jpg" alt="Dabeli">
-    <img src="images/pav-bhaji.jpg" alt="Pav Bhaji">
-    <img src="images/tandoori-burger.jpg" alt="Tandoori Burger">
-    <img src="images/vada-pav.jpg" alt="Vada Pav">
+    <img src="golgappe.jpg" alt="Golgappa">
+    <img src="dahi-bhalla.jpg" alt="Dahi Bhalla">
+    <img src="dabeli.jpg" alt="Dabeli">
+    <img src="pav-bhaji.jpg" alt="Pav Bhaji">
+    <img src="tandoori-burger.jpg" alt="Tandoori Burger">
+    <img src="vada-pav.jpg" alt="Vada Pav">
   </div>
 </section>
 
@@ -100,11 +99,11 @@
   <div class="payment-cards">
     <div class="payment-card">
       <h3>PhonePe</h3>
-      <img src="images/phonepe-qr.png" alt="PhonePe UPI QR code" class="qr-img">
+      <img src="phonepe-qr.png" alt="PhonePe UPI QR code" class="qr-img">
     </div>
     <div class="payment-card">
       <h3>Paytm</h3>
-      <img src="images/paytm-qr.jpg" alt="Paytm UPI QR code" class="qr-img">
+      <img src="paytm-qr.jpg" alt="Paytm UPI QR code" class="qr-img">
     </div>
   </div>
   <div class="how-to-pay">
@@ -139,7 +138,7 @@
 </section>
 
 <footer class="footer">
-  <img src="images/logo.png" alt="Oyee Hoyee Chaat" class="footer-logo">
+  <img src="logo.png" alt="Oyee Hoyee Chaat" class="footer-logo">
   <p>&copy; 2026 Oyee Hoyee Chaat. All rights reserved.</p>
 </footer>
 
@@ -192,8 +191,8 @@
       <h3>Scan &amp; Pay</h3>
       <p class="section-sub">Pay ₹<span id="payAmount">0</span> using PhonePe or Paytm</p>
       <div class="payment-cards small">
-        <div class="payment-card"><h4>PhonePe</h4><img src="images/phonepe-qr.png" alt="PhonePe QR" class="qr-img"></div>
-        <div class="payment-card"><h4>Paytm</h4><img src="images/paytm-qr.jpg" alt="Paytm QR" class="qr-img"></div>
+        <label class="payment-card payment-option"><input type="radio" name="paymentMethod" value="PhonePe" checked><span class="pay-choice">PhonePe</span><img src="phonepe-qr.png" alt="PhonePe QR" class="qr-img"></label>
+        <label class="payment-card payment-option"><input type="radio" name="paymentMethod" value="Paytm"><span class="pay-choice">Paytm</span><img src="paytm-qr.jpg" alt="Paytm QR" class="qr-img"></label>
       </div>
       <p class="confirm-question">Payment completed?</p>
       <button class="btn btn-primary full-width" id="confirmPaidBtn">Yes, Send Order on WhatsApp</button>

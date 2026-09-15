@@ -1,30 +1,30 @@
 // ---------- MENU DATA ----------
 const MENU = {
   golgappe: [
-    {id:'golgappa', name:'Golgappa', desc:'6 crispy puris filled with spicy, tangy pani', price:30, img:'images/golgappe.jpg'},
-    {id:'suji-golgappa', name:'Suji Golgappa', desc:'5 crunchy semolina puris with tangy pani', price:30, img:'images/suji-golgappe.jpg'},
-    {id:'dahi-golgappe', name:'Dahi Golgappe', desc:'7 puris topped with creamy dahi & chutneys', price:60, img:'images/dahi-golgappe.jpg'},
+    {id:'golgappa', name:'Golgappa', desc:'6 crispy puris filled with spicy, tangy pani', price:30, img:'golgappe.jpg'},
+    {id:'suji-golgappa', name:'Suji Golgappa', desc:'5 crunchy semolina puris with tangy pani', price:30, img:'suji-golgappe.jpg'},
+    {id:'dahi-golgappe', name:'Dahi Golgappe', desc:'7 puris topped with creamy dahi & chutneys', price:60, img:'golgappe.jpg'},
   ],
   chaat: [
-    {id:'dahi-bhalla', name:'Dahi Bhalla', desc:'Soft lentil dumplings soaked in curd & chutneys', price:60, img:'images/dahi-bhalla.jpg'},
-    {id:'papdi-chaat', name:'Papdi Chaat', desc:'Crisp papdi loaded with curd, chutneys & sev', price:50, img:'images/papdi-chaat.jpg'},
-    {id:'sukhi-puri', name:'Sukhi Puri', desc:'Dry puri chaat with tangy masala & sev', price:50, img:'images/sukhi-puri.jpg'},
-    {id:'aloo-chaat', name:'Aloo Chaat', desc:'Crispy fried potatoes tossed in spicy masala', price:60, img:'images/aloo-chaat.jpg'},
-    {id:'aloo-tikki', name:'Aloo Tikki', desc:'Golden pan-fried potato patties with chutney', price:60, img:'images/aloo-tikki.jpg'},
+    {id:'dahi-bhalla', name:'Dahi Bhalla', desc:'Soft lentil dumplings soaked in curd & chutneys', price:60, img:'dahi-bhalla.jpg'},
+    {id:'papdi-chaat', name:'Papdi Chaat', desc:'Crisp papdi loaded with curd, chutneys & sev', price:50, img:'papdi-chaat.jpg'},
+    {id:'sukhi-puri', name:'Sukhi Puri', desc:'Dry puri chaat with tangy masala & sev', price:50, img:'suji-golgappe.jpg'},
+    {id:'aloo-chaat', name:'Aloo Chaat', desc:'Crispy fried potatoes tossed in spicy masala', price:60, img:'aloo-chaat.jpg'},
+    {id:'aloo-tikki', name:'Aloo Tikki', desc:'Golden pan-fried potato patties with chutney', price:60, img:'aloo-tikki.jpg'},
   ],
   burgers: [
-    {id:'veg-mayo-burger', name:'Veg Mayonnaise Burger', desc:'Loaded veg patty with creamy mayo & veggies', price:30, img:'images/veg-mayo-burger.jpg'},
-    {id:'desi-burger', name:'Desi Burger', desc:'Spiced veg patty, Indian street-style burger', price:30, img:'images/desi-burger.jpg'},
-    {id:'tandoori-burger', name:'Tandoori Burger', desc:'Smoky tandoori veg patty with fresh veggies', price:40, img:'images/tandoori-burger.jpg'},
-    {id:'cheese-burger', name:'Cheese Burger', desc:'Classic veg burger loaded with melted cheese', price:60, img:'images/cheese-slice-burger.jpg'},
-    {id:'cheese-slice-burger', name:'Cheese Slice Burger', desc:'Veg patty topped with a gooey cheese slice', price:60, img:'images/cheese-slice-burger.jpg'},
+    {id:'veg-mayo-burger', name:'Veg Mayonnaise Burger', desc:'Loaded veg patty with creamy mayo & veggies', price:30, img:'veg-mayo-burger.jpg'},
+    {id:'desi-burger', name:'Desi Burger', desc:'Spiced veg patty, Indian street-style burger', price:30, img:'desi-burger.jpg'},
+    {id:'tandoori-burger', name:'Tandoori Burger', desc:'Smoky tandoori veg patty with fresh veggies', price:40, img:'tandoori-burger.jpg'},
+    {id:'cheese-burger', name:'Cheese Burger', desc:'Classic veg burger loaded with melted cheese', price:60, img:'cheese-slice-burger.jpg'},
+    {id:'cheese-slice-burger', name:'Cheese Slice Burger', desc:'Veg patty topped with a gooey cheese slice', price:60, img:'cheese-slice-burger.jpg'},
   ],
   fastfood: [
-    {id:'vada-pav', name:'Vada Pav', desc:'Spiced potato vada in a soft pav with chutneys', price:40, img:'images/vada-pav.jpg'},
-    {id:'dabeli', name:'Dabeli', desc:'Sweet & spicy potato filling in a masala pav', price:40, img:'images/dabeli.jpg'},
-    {id:'chowmein', name:'Chowmein', desc:'Stir-fried noodles tossed with veggies & spices', price:30, img:'images/chowmein.jpg', variants:[{label:'Half',price:30},{label:'Full',price:60}]},
-    {id:'pav-bhaji', name:'Pav Bhaji', desc:'Buttery mashed veggie bhaji with soft pav', price:60, img:'images/pav-bhaji.jpg'},
-    {id:'bread-pakoda', name:'Bread Pakoda', desc:'Crispy stuffed bread fritters, deep fried fresh', price:20, img:'images/bread-pakora.jpg'},
+    {id:'vada-pav', name:'Vada Pav', desc:'Spiced potato vada in a soft pav with chutneys', price:40, img:'vada-pav.jpg'},
+    {id:'dabeli', name:'Dabeli', desc:'Sweet & spicy potato filling in a masala pav', price:40, img:'dabeli.jpg'},
+    {id:'chowmein', name:'Chowmein', desc:'Stir-fried noodles tossed with veggies & spices', price:30, img:'chowmein.jpg', variants:[{label:'Half',price:30},{label:'Full',price:60}]},
+    {id:'pav-bhaji', name:'Pav Bhaji', desc:'Buttery mashed veggie bhaji with soft pav', price:60, img:'pav-bhaji.jpg'},
+    {id:'bread-pakoda', name:'Bread Pakoda', desc:'Crispy stuffed bread fritters, deep fried fresh', price:20, img:'bread-pakora.jpg'},
   ],
   others: []
 };
@@ -34,6 +34,8 @@ const WHATSAPP_NUMBER = '919899242643';
 // ---------- CART STATE ----------
 // cart key = itemId or itemId__variantLabel
 let cart = {};
+try { cart = JSON.parse(localStorage.getItem('oyeeHoyeeCart') || '{}'); } catch(e) { cart = {}; }
+function saveCart(){ try { localStorage.setItem('oyeeHoyeeCart', JSON.stringify(cart)); } catch(e) {} }
 
 function cartKey(item, variant){ return variant ? `${item.id}__${variant.label}` : item.id; }
 
@@ -52,15 +54,17 @@ function addToCart(item, variant){
     };
   }
   cart[key].qty++;
+  saveCart();
   renderAll();
 }
 function changeQty(key, delta){
   if(!cart[key]) return;
   cart[key].qty += delta;
   if(cart[key].qty <= 0) delete cart[key];
+  saveCart();
   renderAll();
 }
-function removeFromCart(key){ delete cart[key]; renderAll(); }
+function removeFromCart(key){ delete cart[key]; saveCart(); renderAll(); }
 
 function cartTotals(){
   let count=0, total=0;
@@ -86,7 +90,7 @@ function foodCardHTML(item){
     }).join('') + `</div>`;
     return `<div class="food-card" data-id="${item.id}">
       <div class="food-img-wrap" data-img="${item.img}" data-name="${item.name}">
-        <img src="${item.img}" alt="${item.name}">
+        <img src="${item.img}" alt="${item.name}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='logo.png';this.classList.add('img-fallback');">
       </div>
       <div class="food-body">
         <h3 class="food-name">${item.name}</h3>
@@ -104,7 +108,7 @@ function foodCardHTML(item){
   }
   return `<div class="food-card" data-id="${item.id}">
     <div class="food-img-wrap" data-img="${item.img}" data-name="${item.name}">
-      <img src="${item.img}" alt="${item.name}">
+      <img src="${item.img}" alt="${item.name}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='logo.png';this.classList.add('img-fallback');">
     </div>
     <div class="food-body">
       <h3 class="food-name">${item.name}</h3>
@@ -165,7 +169,7 @@ function renderCartDrawer(){
   } else {
     container.innerHTML = entries.map(([key,line])=>`
       <div class="cart-line" data-key="${key}">
-        <img src="${line.img}" alt="${line.name}">
+        <img src="${line.img}" alt="${line.name}" loading="lazy" onerror="this.onerror=null;this.src='logo.png';this.classList.add('img-fallback');">
         <div class="cart-line-info">
           <div class="name">${line.name}</div>
           <div class="price">₹${line.price} x ${line.qty}</div>
@@ -250,6 +254,8 @@ function goToSummary(){
 function goToPayment(){
   const {total} = cartTotals();
   document.getElementById('payAmount').textContent = total;
+  const selected = document.querySelector('input[name=paymentMethod]:checked');
+  if(!selected){ const first = document.querySelector('input[name=paymentMethod]'); if(first) first.checked = true; }
   document.getElementById('stepSummary').classList.add('hidden');
   document.getElementById('stepPayment').classList.remove('hidden');
 }
@@ -259,16 +265,18 @@ function sendWhatsAppOrder(){
   const mobile = document.getElementById('custMobile').value.trim();
   const note = document.getElementById('custNote').value.trim();
   const {total} = cartTotals();
+  const paymentMethod = document.querySelector('input[name=paymentMethod]:checked')?.value || 'PhonePe / Paytm';
 
   let lines = Object.values(cart).map(l => `${l.name} x ${l.qty} = ₹${l.qty*l.price}`);
   let msg = `Hello OYEE HOYEE CHAAT,\n\nI want to place an order.\n\nName: ${name}\nMobile: ${mobile}\n`;
   if(note) msg += `Note: ${note}\n`;
-  msg += `\nOrder:\n\n${lines.join('\n')}\n\nTotal: ₹${total}\n\nPayment: UPI\nPayment Method: PhonePe / Paytm\n\nPlease confirm my order.`;
+  msg += `\nOrder:\n\n${lines.join('\n')}\n\nTotal: ₹${total}\n\nPayment: UPI\nPayment Method: ${paymentMethod}\n\nPlease confirm my order.`;
 
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
   window.open(url, '_blank');
 
   cart = {};
+  saveCart();
   renderAll();
   closeCheckout();
 }

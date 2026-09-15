@@ -302,3 +302,17 @@ section{padding:70px 20px;max-width:1200px;margin:0 auto;}
 @media(prefers-reduced-motion:reduce){
   *{transition:none !important;animation:none !important;}
 }
+
+/* Premium image + payment polish */
+.food-img-wrap{background:var(--bg-soft);}
+.food-img-wrap img{will-change:transform;transform-origin:center;user-select:none;-webkit-user-drag:none;}
+.food-img-wrap:hover img{transform:scale(1.035);}
+.food-img-wrap:active img,.food-img-wrap.tapped img{transform:scale(1.09);}
+.food-img-wrap::after{content:'Tap to view';position:absolute;right:10px;bottom:10px;padding:5px 9px;border-radius:999px;background:rgba(0,0,0,.62);color:#fff;font-size:.68rem;opacity:0;transition:opacity .2s ease;pointer-events:none;}
+.food-img-wrap:hover::after,.food-img-wrap:focus-within::after{opacity:1;}
+.img-fallback{object-fit:contain!important;padding:24px;background:var(--bg-soft);}
+.payment-option{position:relative;cursor:pointer;transition:transform .2s ease,border-color .2s ease;}
+.payment-option input{position:absolute;opacity:0;pointer-events:none;}
+.payment-option:has(input:checked){border-color:var(--gold);transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.22);}
+.pay-choice{display:block;color:var(--gold);font-weight:700;margin-bottom:10px;}
+@media(max-width:640px){.food-img-wrap::after{opacity:1;font-size:.62rem;padding:4px 7px;}.payment-card{width:100%;max-width:260px;}}
